@@ -1,5 +1,5 @@
-const KEY = 'demon-pack-lab-154aa49400d3a0';
-const PATHS = ["/","/cards/","/guide/","/about/","/privacy/","/contact/","/terms/","/guide/apex/","/guide/mythic/","/offline.html","/manifest.webmanifest","/assets/apex-prism.webp","/assets/app-icon-192.png","/assets/app-icon-512.png","/assets/demon-gacha-guide-binder.webp","/assets/demon-gacha-guide-foil.webp","/assets/demon-gacha-guide-pack.webp","/assets/demon-pack-lab-logo.webp","/assets/site-29df62c55962/app.mjs","/assets/site-29df62c55962/search.mjs","/assets/site-29df62c55962/styles.css","/assets/site-29df62c55962/data.mjs","/assets/site-29df62c55962/release-state.mjs"];
+const KEY = 'demon-pack-lab-50a3a005ec845a';
+const PATHS = ["/","/cards/","/guide/","/about/","/privacy/","/contact/","/terms/","/guide/apex/","/guide/mythic/","/offline.html","/manifest.webmanifest","/assets/apex-prism.webp","/assets/app-icon-192.png","/assets/app-icon-512.png","/assets/demon-gacha-guide-binder.webp","/assets/demon-gacha-guide-foil.webp","/assets/demon-gacha-guide-pack.webp","/assets/demon-pack-lab-logo.webp","/assets/site-01c790a6fe8e/app.mjs","/assets/site-01c790a6fe8e/search.mjs","/assets/site-01c790a6fe8e/styles.css","/assets/site-01c790a6fe8e/data.mjs","/assets/site-01c790a6fe8e/release-state.mjs"];
 self.addEventListener('install', event => event.waitUntil(caches.open(KEY).then(cache => cache.addAll(PATHS))));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys =>
   Promise.all(keys.filter(key => key.startsWith('demon-pack-lab-') && key !== KEY).map(key => caches.delete(key)))

@@ -155,3 +155,69 @@ h1,h2,h3{line-height:1.16;letter-spacing:-.035em;margin:0 0 .54em}h1{font-size:c
 [data-reference-catalog] .card-search{max-width:380px;margin-bottom:8px}
 @media(max-width:760px){.top-nav .collection-link svg{display:none}.card-actions .button{font-size:.84rem}}
 @media(max-width:490px){.top-nav{display:grid;grid-template-columns:.75fr .75fr .75fr 1.35fr;gap:2px}.top-nav a{justify-content:center;padding-inline:3px;gap:3px;font-size:.78rem}.top-nav svg{width:13px;height:13px}.favorite-count{min-width:16px;min-height:17px;padding-inline:3px}.card-actions a svg{display:none}.card-actions .button{font-size:.75rem;padding-inline:3px}.card-actions .button svg{width:14px;height:14px}.rarest-card{grid-template-columns:minmax(88px,.5fr) minmax(0,1fr);gap:9px;padding:9px}.rarest-card .detail-stats{gap:4px}.rarest-card .detail-stats div{padding:4px}.rarity-table{min-width:0}.rarity-table th,.rarity-table td{padding:6px 4px;font-size:.76rem}.rarity-table .card-thumbnail{width:32px;height:22px}.rarity-table .table-card{gap:4px}.rarity-table .table-card small{overflow-wrap:anywhere}}
+
+/* Shared footer game links */
+footer details.footer-games-scroll-menu {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+}
+
+footer details.footer-games-scroll-menu > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-block-size: 44px;
+  max-inline-size: 100%;
+  cursor: pointer;
+  list-style: none;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+footer details.footer-games-scroll-menu > summary::-webkit-details-marker {
+  display: none;
+}
+
+footer details.footer-games-scroll-menu .footer-games-scroll-chevron {
+  flex: none;
+  inline-size: 0.45rem;
+  block-size: 0.45rem;
+  margin-inline-start: 0.2rem;
+  border-inline-end: 1.5px solid currentColor;
+  border-block-end: 1.5px solid currentColor;
+  transform: translateY(-0.12rem) rotate(45deg);
+}
+
+footer details.footer-games-scroll-menu[open] .footer-games-scroll-chevron {
+  transform: translateY(0.12rem) rotate(225deg);
+}
+
+footer details.footer-games-scroll-menu > .footer-games-scroll-list {
+  box-sizing: border-box;
+  flex-wrap: nowrap;
+  max-inline-size: 100%;
+  max-block-size: min(16.5rem, 55vh);
+  max-block-size: min(16.5rem, 55dvh);
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scroll-padding-block: 4px;
+}
+
+footer details.footer-games-scroll-menu .footer-games-scroll-list a {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  min-block-size: 44px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+footer details.footer-games-scroll-menu > summary:focus-visible,
+footer details.footer-games-scroll-menu > .footer-games-scroll-list:focus-visible,
+footer details.footer-games-scroll-menu .footer-games-scroll-list a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}

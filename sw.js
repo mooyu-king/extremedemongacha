@@ -1,4 +1,4 @@
-const KEY = 'demon-pack-lab-4d1e657419f558';
+const KEY = 'demon-pack-lab-32e49addcae440';
 const PATHS = ["/","/cards/","/guide/","/about/","/privacy/","/contact/","/terms/","/guide/apex/","/guide/mythic/","/offline.html","/manifest.webmanifest","/assets/apex-prism.webp","/assets/app-icon-192.png","/assets/app-icon-512.png","/assets/demon-gacha-guide-binder.webp","/assets/demon-gacha-guide-foil.webp","/assets/demon-gacha-guide-pack.webp","/assets/demon-pack-lab-logo.webp","/assets/site-804ecc96369a/app.mjs","/assets/site-804ecc96369a/search.mjs","/assets/site-804ecc96369a/styles.css","/assets/site-804ecc96369a/data.mjs","/assets/site-804ecc96369a/release-state.mjs"];
 self.addEventListener('install', event => event.waitUntil(caches.open(KEY).then(cache => cache.addAll(PATHS))));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys =>
